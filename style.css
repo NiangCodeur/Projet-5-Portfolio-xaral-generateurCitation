@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+body {
+    background: #01d0f4;
+}
+h2 {
+    text-align: center;
+    color: #01d0f4;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+.container-box {
+    background: #fff;
+    width: 700px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.container-box blockquote {
+    font-size: 20px;
+    min-height: 120px;
+    margin-top: 50px; 
+}
+.container-box blockquote::before, .container-box blockquote::after {
+    content: '"';
+}
+.container-box span {
+    display: block;
+    margin-top: 10px;
+    float: right;
+    position: relative; 
+
+}
+.container-box .btn {
+    background: #01d0f4;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 18px;
+    margin-left: 80px;
+}
+.container-box .btn:hover {
+    background: #0191c8;
+}
